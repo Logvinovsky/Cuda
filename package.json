@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/Logvinovsky/Cuda#readme",
   "dependencies": {
-    "serve": "^11.3.0"
+    "serve": "^14.2.8"
   }
 }
